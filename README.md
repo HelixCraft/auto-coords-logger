@@ -59,4 +59,4 @@ The built jar will be in `build/libs/`
 
 ## License
 
-This project is licensed under CC0-1.0 - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the [GNU General Public License v3.0](LICENSE).
